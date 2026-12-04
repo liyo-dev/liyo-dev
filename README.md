@@ -41,14 +41,6 @@ Muchos nacieron en game jams. Están todos en [itch.io](https://liyodev.itch.io/
   <a href="https://sergiogarciadev.itch.io/where-everything-started"><img width="32%" src="https://img.itch.zone/aW1nLzEyOTcxOTU1LnBuZw==/315x250%23c/huG7Wo.png" alt="Where Everything Started" title="Where Everything Started" /></a>
 </p>
 
-## 🧩 Otros proyectos
-
-| Proyecto | Qué es | Tecnología |
-|---|---|---|
-| [pixel-wars](https://github.com/liyo-dev/pixel-wars) | Juego multijugador en el navegador | Deno Fresh, TypeScript |
-| [chat](https://github.com/liyo-dev/chat) | Chat en tiempo real | Node, Express, socket.io |
-| [lanzador-microservicios](https://github.com/liyo-dev/lanzador-microservicios) | Lanzador de microservicios | TypeScript |
-
 ## 🛠️ Con qué trabajo
 
 <p>
