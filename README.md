@@ -8,7 +8,7 @@ Desarrollador de videojuegos y fullstack en Málaga. Firmo como **liyodev** lo q
   <img width="100%" src="https://img.itch.zone/aW1nLzMxOTQ3Mzk3LnBuZw==/original/AS0GHI.png" alt="El Sendero de las Estrellas" />
 </a>
 
-RPG de fantasía con magia en 3D, hecho en solitario con Unity 6 (URP). Del mismo mundo nació mi novela. En desarrollo.
+RPG de fantasía en 3D, hecho con Unity 6 (URP). Del mismo mundo nació mi novela. En desarrollo.
 
 Lo que hay por dentro:
 
