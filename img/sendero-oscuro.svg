@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Un sendero de estrellas">
+<circle cx="392.1" cy="20.8" r="0.7" fill="#8b949e" opacity="0.35"/>
+<circle cx="979.1" cy="15.2" r="0.7" fill="#8b949e" opacity="0.7"/>
+<circle cx="263.3" cy="14.4" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="294.0" cy="60.0" r="0.7" fill="#8b949e" opacity="0.7"/>
+<circle cx="156.1" cy="27.9" r="0.7" fill="#8b949e" opacity="0.7"/>
+<circle cx="700.9" cy="10.9" r="0.9" fill="#8b949e" opacity="0.35"/>
+<circle cx="666.9" cy="19.1" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="648.0" cy="61.9" r="0.9" fill="#8b949e" opacity="0.35"/>
+<circle cx="696.3" cy="68.6" r="1.1" fill="#8b949e" opacity="0.35"/>
+<circle cx="656.3" cy="12.2" r="0.7" fill="#8b949e" opacity="0.7"/>
+<circle cx="253.0" cy="72.7" r="1.4" fill="#8b949e" opacity="0.5"/>
+<circle cx="559.4" cy="96.5" r="1.1" fill="#8b949e" opacity="0.5"/>
+<circle cx="303.1" cy="23.6" r="0.9" fill="#8b949e" opacity="0.35"/>
+<circle cx="687.8" cy="57.5" r="1.1" fill="#8b949e" opacity="0.7"/>
+<circle cx="539.6" cy="65.7" r="0.7" fill="#8b949e" opacity="0.35"/>
+<circle cx="614.1" cy="22.2" r="1.1" fill="#8b949e" opacity="0.35"/>
+<circle cx="1111.3" cy="47.3" r="0.7" fill="#8b949e" opacity="0.7"/>
+<circle cx="686.2" cy="91.8" r="1.1" fill="#8b949e" opacity="0.5"/>
+<circle cx="830.4" cy="64.2" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="1001.2" cy="98.6" r="1.4" fill="#8b949e" opacity="0.7"/>
+<circle cx="793.7" cy="11.9" r="1.1" fill="#8b949e" opacity="0.7"/>
+<circle cx="692.0" cy="72.8" r="1.4" fill="#8b949e" opacity="0.5"/>
+<circle cx="855.6" cy="92.9" r="1.1" fill="#8b949e" opacity="0.35"/>
+<circle cx="1120.0" cy="40.8" r="0.7" fill="#8b949e" opacity="0.5"/>
+<circle cx="79.6" cy="81.3" r="0.9" fill="#8b949e" opacity="0.7"/>
+<circle cx="302.2" cy="44.3" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="206.3" cy="45.4" r="1.1" fill="#8b949e" opacity="0.35"/>
+<circle cx="976.8" cy="90.7" r="1.1" fill="#8b949e" opacity="0.7"/>
+<circle cx="500.0" cy="41.2" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="188.1" cy="23.3" r="0.9" fill="#8b949e" opacity="0.7"/>
+<circle cx="285.3" cy="53.5" r="0.9" fill="#8b949e" opacity="0.5"/>
+<circle cx="342.7" cy="20.3" r="1.1" fill="#8b949e" opacity="0.7"/>
+<circle cx="678.3" cy="99.4" r="0.7" fill="#8b949e" opacity="0.5"/>
+<circle cx="1071.4" cy="82.4" r="1.4" fill="#8b949e" opacity="0.5"/>
+<circle cx="480.8" cy="16.1" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="234.9" cy="102.5" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="139.7" cy="64.9" r="0.7" fill="#8b949e" opacity="0.35"/>
+<circle cx="678.8" cy="58.6" r="1.1" fill="#8b949e" opacity="0.7"/>
+<circle cx="40.1" cy="91.7" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="758.6" cy="99.6" r="1.1" fill="#8b949e" opacity="0.5"/>
+<circle cx="155.0" cy="89.2" r="1.4" fill="#8b949e" opacity="0.5"/>
+<circle cx="580.9" cy="14.4" r="0.7" fill="#8b949e" opacity="0.7"/>
+<circle cx="414.3" cy="31.9" r="0.9" fill="#8b949e" opacity="0.7"/>
+<circle cx="37.3" cy="99.2" r="1.1" fill="#8b949e" opacity="0.35"/>
+<circle cx="824.3" cy="95.6" r="1.1" fill="#8b949e" opacity="0.7"/>
+<circle cx="1028.7" cy="74.2" r="1.1" fill="#8b949e" opacity="0.7"/>
+<path d="M34,88 L150,72 L252,82 L384,54 L520,64 L642,38 L792,50 L930,26 L1058,36 L1160,18" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="1.6 6" stroke-linecap="round" opacity="0.9"/>
+<circle cx="34" cy="88" r="3.3" fill="#E3B341"/>
+<circle cx="150" cy="72" r="4.5" fill="#E3B341"/>
+<circle cx="252" cy="82" r="3.3" fill="#E3B341"/>
+<path d="M384.0,48.0 L385.7,52.3 L390.0,54.0 L385.7,55.7 L384.0,60.0 L382.3,55.7 L378.0,54.0 L382.3,52.3Z" fill="#E3B341"/>
+<circle cx="520" cy="64" r="3.9" fill="#E3B341"/>
+<circle cx="642" cy="38" r="4.8" fill="#E3B341"/>
+<circle cx="792" cy="50" r="3.3" fill="#E3B341"/>
+<path d="M930.0,19.0 L932.0,24.0 L937.0,26.0 L932.0,28.0 L930.0,33.0 L928.0,28.0 L923.0,26.0 L928.0,24.0Z" fill="#E3B341"/>
+<circle cx="1058" cy="36" r="4.2" fill="#E3B341"/>
+<path d="M1160.0,5.0 L1163.6,14.4 L1173.0,18.0 L1163.6,21.6 L1160.0,31.0 L1156.4,21.6 L1147.0,18.0 L1156.4,14.4Z" fill="#E3B341"/>
+</svg>
