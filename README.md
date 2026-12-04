@@ -21,6 +21,18 @@ Lo que hay por dentro:
 
 [Web del juego](https://senderoestrellasweb.web.app/) · [La novela](https://www.amazon.es/dp/B0HGYNK1J6)
 
+### En desarrollo
+
+El grafo narrativo, el Director de cinemáticas y los kits siguen en construcción, así que el código todavía no es público. Así se ven por dentro, en el editor de Unity.
+
+**Grafo narrativo.** Cada tarjeta es un paso de la historia: un diálogo, una cinemática, un combate o una decisión. Las líneas marcan qué viene después según lo que haga el jugador.
+
+<img width="100%" src="img/grafo-narrativo.png" alt="Editor del grafo narrativo en Unity" />
+
+**Director de cinemáticas.** Una cinemática se monta plano a plano: a la izquierda la lista de planos, en el centro el encuadre tal como se verá en el juego y debajo la línea de tiempo con las frases.
+
+<img width="100%" src="img/director-cinematicas.png" alt="Director de cinemáticas en Unity" />
+
 ### Otros juegos
 
 Casi todos nacieron en game jams. Están en [itch.io](https://liyodev.itch.io/).
