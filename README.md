@@ -19,7 +19,7 @@ Lo que hay por dentro:
 - **Doblaje y música propios:** voces y banda sonora hechas para el juego.
 - **Webs:** la del juego en Astro y la mía con Firebase Hosting.
 
-[Web del juego](https://senderoestrellasweb.web.app/) · [Código](https://github.com/liyo-dev/ElSenderoDeLasEstrellas) · [La novela](https://www.amazon.es/dp/B0HGYNK1J6)
+[Web del juego](https://senderoestrellasweb.web.app/) · [La novela](https://www.amazon.es/dp/B0HGYNK1J6)
 
 ### Otros juegos
 
