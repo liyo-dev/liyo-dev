@@ -1,52 +1,74 @@
-# LiyoDev
+<p align="center"><img width="100%" src="img/cabecera.webp" alt="LiyoDev" /></p>
 
-Estudio independiente de Málaga fundado por Raúl Báez. Creamos videojuegos, herramientas para Unity y novelas de fantasía.
+Soy Raúl Báez, desarrollador de software de Málaga, y LiyoDev es mi estudio. Hago videojuegos y herramientas para Unity, y he escrito una novela de fantasía.
 
-[Web del estudio](https://liyodev.com/) · [YouTube](https://www.youtube.com/@liyodev) · [Instagram](https://www.instagram.com/liyo.dev)
+[Web](https://liyodev.com/) · [YouTube](https://www.youtube.com/@liyodev) · [Instagram](https://www.instagram.com/liyo.dev)
 
 ## Videojuegos
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://senderodelasestrellas.com/"><img width="100%" src="https://liyodev.com/assets/img/sendero/sendero-estudio.webp" alt="Liam, Will y Estela en el Sendero" /></a>
-<h3>El Sendero de las Estrellas</h3>
-<p>Un camino mágico concede un único deseo. Acompaña a Will, Estela y Liam en un RPG de fantasía con magia en tiempo real y voces en español.</p>
-<p><strong>Demo para Windows · 24 de diciembre de 2026</strong></p>
-<a href="https://senderodelasestrellas.com/">Ver el tráiler →</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://liyodev.com/#cabezudos"><img width="100%" src="https://liyodev.com/assets/img/cabezudosShow.webp" alt="Cabezudos Show en la plaza del pueblo" /></a>
-<h3>Cabezudos Show</h3>
-<p>Elige tu cabezudo y reta a tus amigos en el concurso más disparatado de la plaza del pueblo.</p>
-<p><strong>Próximamente · De 2 a 8 jugadores en el navegador</strong></p>
-</td>
-</tr>
-</table>
-
-## [Kits para Unity](https://liyodev.com/#herramientas)
-
-<table>
-<tr>
-<td width="50%" valign="top"><img width="100%" src="img/grafo-narrativo.png" alt="Editor de misiones en Unity" /><h3>Narrative Graph</h3>Conecta diálogos, objetivos y combates en un editor visual de misiones.</td>
-<td width="50%" valign="top"><img width="100%" src="img/director-cinematicas.png" alt="Vista de cámara y línea de tiempo en Unity" /><h3>Director</h3>Ajusta planos, pausas y diálogos en una línea de tiempo.</td>
-</tr>
-<tr>
-<td valign="top"><strong>Playtest Kit</strong><br />Relaciona los informes de los jugadores con el momento de la partida en que ocurrió el problema.</td>
-<td valign="top"><strong>Localization Kit</strong><br />Compara cada frase con sus traducciones y revisa las sugerencias de IA.</td>
-</tr>
-</table>
-
-[Consultar los kits en desarrollo →](https://liyodev.com/#herramientas)
-
-## La novela
-
-<a href="https://www.amazon.es/dp/B0HGYNK1J6"><img align="left" width="118" src="https://liyodev.com/assets/img/novela-sendero.webp" alt="Cubierta de El Sendero de las Estrellas" /></a>
+<a href="https://senderodelasestrellas.com/"><img align="left" width="368" src="img/portada-sendero.webp" alt="Liam, Will y Estela en el camino de luz, bajo el título El Sendero de las Estrellas" /></a>
 
 ### El Sendero de las Estrellas
 
-La aventura completa de Will, Estela y Liam en 28 capítulos, escrita por Raúl Báez.
+**RPG de fantasía · Demo para Windows el 24 de diciembre**
 
-**[Comprar en Amazon](https://www.amazon.es/dp/B0HGYNK1J6)** · Tapa blanda y Kindle
+Will, Estela y Liam buscan un camino mágico que concede un único deseo. Con magia en tiempo real y voces en español.
+
+[Ver el tráiler](https://senderodelasestrellas.com/)
+
+<br clear="all" />
+
+<a href="https://liyodev.com/#cabezudos"><img align="left" width="368" src="img/portada-cabezudos.webp" alt="Cartel de Cabezudos Show: tres cabezudos en la plaza del pueblo, de noche" /></a>
+
+### Cabezudos Show
+
+**Party game para navegador · Próximamente**
+
+De 2 a 8 jugadores con cabezas de cartón piedra compiten en un concurso en la plaza del pueblo.
+
+[Ver la ficha](https://liyodev.com/#cabezudos)
+
+<br clear="all" />
+
+## Kits para Unity
+
+<a href="https://liyodev.com/#herramientas"><img align="left" width="368" src="img/portada-narrative-graph.webp" alt="Narrative Graph en Unity, con los pasos de una misión conectados" /></a>
+
+### Narrative Graph
+
+**Editor de misiones · En desarrollo**
+
+Conecta diálogos, objetivos y combates en un grafo, y prueba un paso sin repetir todo el capítulo.
+
+<br clear="all" />
+
+<a href="https://liyodev.com/#herramientas"><img align="left" width="368" src="img/portada-director.webp" alt="Director en Unity, con la lista de planos, la vista de cámara y la línea de tiempo" /></a>
+
+### Director
+
+**Editor de cinemáticas · En desarrollo**
+
+Monta una escena plano a plano y ajusta encuadres, pausas y diálogos en una línea de tiempo.
+
+<br clear="all" />
+
+También estoy preparando otros dos:
+
+- **Playtest Kit** relaciona los informes de los jugadores con el momento de la partida en que ocurrió el problema.
+- **Localization Kit** compara cada frase con sus traducciones y permite revisar las sugerencias de la IA.
+
+[Ver los cuatro kits](https://liyodev.com/#herramientas)
+
+## La novela
+
+<a href="https://www.amazon.es/dp/B0HGYNK1J6"><img align="left" width="368" src="img/portada-novela.webp" alt="Cubierta de la novela El Sendero de las Estrellas, de Raúl Báez" /></a>
+
+### El Sendero de las Estrellas
+
+**Novela de fantasía · Tapa blanda y Kindle**
+
+La aventura completa de Will, Estela y Liam, en 28 capítulos.
+
+[Comprar en Amazon](https://www.amazon.es/dp/B0HGYNK1J6)
 
 <br clear="all" />
