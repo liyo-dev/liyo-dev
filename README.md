@@ -3,44 +3,41 @@
   <img width="100%" src="img/sendero-claro.svg" alt="Un sendero de estrellas" />
 </picture>
 
-# Raúl Báez
+# Raúl Báez · LiyoDev
 
-Desarrollador de videojuegos y fullstack en Málaga. Firmo como **liyodev** lo que hago por mi cuenta: juegos y una novela.
+Soy desarrollador full stack en Málaga. En mi tiempo libre hago videojuegos y creo herramientas para contar historias en Unity.
+
+[Portfolio](https://liyodev.com/) · [Juegos en itch.io](https://liyodev.itch.io/) · [LinkedIn](https://www.linkedin.com/in/liyodev)
+
+## El Sendero de las Estrellas
+
+Todo empieza con una carta en la habitación de Will. Así arranca el RPG de fantasía en 3D que desarrollo en solitario con **Unity 6 y C#**. De este mismo mundo nació [mi primera novela](https://www.amazon.es/dp/B0HGYNK1J6).
+
+**[Ver el tráiler y la información de la demo](https://senderodelasestrellas.com/)** · 24 de diciembre de 2026 · PC Windows
 
 <a href="https://senderodelasestrellas.com/">
   <img width="100%" src="https://img.itch.zone/aW1nLzMxOTQ3Mzk3LnBuZw==/original/AS0GHI.png" alt="El Sendero de las Estrellas" />
 </a>
 
-## El Sendero de las Estrellas
+## Cómo construyo el juego
 
-RPG de fantasía en 3D, hecho con Unity 6 (URP). Del mismo mundo nació mi novela. En desarrollo.
+Para dar al mundo de Will un aspecto de dibujo, escribí un shader para URP. Para contar su historia, estoy creando dos herramientas que también podré usar en otros juegos.
 
-[Web del juego](https://senderodelasestrellas.com/) · [La novela](https://www.amazon.es/dp/B0HGYNK1J6)
+### Grafo narrativo
 
-Lo que hay por dentro:
+Cuando Will lee la carta, se activa su primera misión. En el grafo conecto ese evento con los diálogos, los objetivos y los combates que vienen después. Si cambio el orden de una escena, puedo hacerlo desde el editor.
 
-- **Kits reutilizables:** los sistemas del juego están separados en módulos que puedo llevar a otros proyectos.
-- **Shader de dibujo propio:** el aspecto visual sale de un shader hecho para el juego, no de un pack.
-- **Sistema narrativo por grafo:** diálogos, misiones y decisiones se montan como nodos conectados.
-- **Herramientas de editor:** ventanas y utilidades de Unity para crear contenido sin tocar código.
-- **Doblaje y música propios:** voces y banda sonora hechas para el juego.
-- **Webs:** la del juego en Astro y la mía con Firebase Hosting.
+![Nodos de la historia conectados en el editor de Unity](img/grafo-narrativo.png)
 
-## En desarrollo
+### Director de cinemáticas
 
-El grafo narrativo, el Director de cinemáticas y los kits siguen en construcción, así que el código todavía no es público. Así se ven por dentro, en el editor de Unity.
+¿Cuánto dura una pausa antes de que un personaje responda? En el Director puedo ajustar el corte de cámara y escuchar cómo encaja con el diálogo. A la izquierda elijo el plano, en el centro veo el encuadre y abajo ajusto los tiempos.
 
-<img width="100%" src="img/grafo-narrativo.png" alt="Editor del grafo narrativo en Unity" />
+![Lista de planos, vista de cámara y línea de tiempo del Director](img/director-cinematicas.png)
 
-<sub>**Grafo narrativo.** Cada tarjeta es un paso de la historia: un diálogo, una cinemática, un combate o una decisión. Las líneas marcan qué viene después según lo que haga el jugador.</sub>
-
-<img width="100%" src="img/director-cinematicas.png" alt="Director de cinemáticas en Unity" />
-
-<sub>**Director de cinemáticas.** Una cinemática se monta plano a plano: a la izquierda la lista de planos, en el centro el encuadre tal como se verá en el juego y debajo la línea de tiempo con las frases.</sub>
+<sub>Ambas herramientas están en desarrollo y su código sigue siendo privado.</sub>
 
 ## Otros juegos
-
-Casi todos nacieron en game jams. Están en [itch.io](https://liyodev.itch.io/).
 
 <table>
   <tr>
@@ -51,13 +48,15 @@ Casi todos nacieron en game jams. Están en [itch.io](https://liyodev.itch.io/).
   </tr>
 </table>
 
-## Con qué trabajo
+## Tecnologías
 
-Unity · C# · TypeScript · Angular · Astro · Node · Java · Spring Boot · Firebase
+| Área | Herramientas |
+| --- | --- |
+| Videojuegos | Unity 6 · C# · URP |
+| Web | TypeScript · Angular · Astro |
+| Backend y servicios | Java · Spring Boot · Node.js · Firebase |
 
-## Dónde encontrarme
-
-[liyodev.com](https://liyodev.com/) · [YouTube](https://www.youtube.com/@liyodev) · [TikTok](https://www.tiktok.com/@liyodev) · [Instagram](https://www.instagram.com/liyo.dev) · [LinkedIn](https://www.linkedin.com/in/liyodev) · [itch.io](https://liyodev.itch.io/)
+Comparto el desarrollo en [YouTube](https://www.youtube.com/@liyodev), [Instagram](https://www.instagram.com/liyo.dev) y [TikTok](https://www.tiktok.com/@liyodev).
 
 <p align="center">
 <picture>
@@ -65,3 +64,4 @@ Unity · C# · TypeScript · Angular · Astro · Node · Java · Spring Boot · 
   <img width="20" src="img/estrella-claro.svg" alt="" />
 </picture>
 </p>
+
