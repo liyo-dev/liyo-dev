@@ -6,15 +6,17 @@ Soy Raúl Báez, desarrollador de software de Málaga, y LiyoDev es mi estudio. 
 
 ## Videojuegos
 
-<a href="https://senderodelasestrellas.com/"><img align="left" width="368" src="img/portada-sendero.webp" alt="Liam, Will y Estela en el camino de luz, bajo el título El Sendero de las Estrellas" /></a>
+<a href="https://senderodelasestrellas.com/"><img align="left" width="368" src="img/portada-sendero.webp" alt="Estela, Will y Liam delante del Gólem, bajo el título El Sendero de las Estrellas" /></a>
 
 ### El Sendero de las Estrellas
 
-**RPG de fantasía · Demo para Windows el 24 de diciembre**
+**RPG de fantasía · Demo gratis para Windows**
 
 Will, Estela y Liam buscan un camino mágico que concede un único deseo. Con magia en tiempo real y voces en español.
 
-[Ver el tráiler](https://senderodelasestrellas.com/)
+La demo ya está disponible en Microsoft Store e itch.io.
+
+[Ver el tráiler y descargar la demo](https://senderodelasestrellas.com/)
 
 <br clear="all" />
 
