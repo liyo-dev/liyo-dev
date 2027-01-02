@@ -14,7 +14,7 @@ Soy Raúl Báez, desarrollador de software de Málaga, y LiyoDev es mi estudio. 
 
 Will, Estela y Liam buscan un camino mágico que concede un único deseo. Con magia en tiempo real y voces en español.
 
-La demo ya está disponible en Microsoft Store e itch.io.
+La demo ya está disponible en itch.io.
 
 [Ver el tráiler y descargar la demo](https://senderodelasestrellas.com/)
 
